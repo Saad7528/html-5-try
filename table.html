@@ -4,11 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Table</title>
+    <link rel="stylesheet" href="styles/home.css">
+    <style>
+        table{
+            border-collapse: collapse;
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 5px 10px;
+        }
+    </style>
 </head>
 <body>
 
+    <header>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+            <li><a href="form.html">Form</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="table.html">Table</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <table>
+                <h1>Html Table</h1>
+
+        <caption>Family members</caption>
         <thead>
+            <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Work</th>
+            </tr>
 
         </thead>
 
@@ -37,6 +67,9 @@
         </tbody>
 
         <tfoot>
+            <tr>
+                <td style="text-align: center;" colspan="4" >Its My Family</td>
+            </tr>
 
         </tfoot>
     </table>
@@ -44,4 +77,8 @@
     
     
 </body>
+
+<footer>
+    <p><small>&copy;2025. All Rights Reserved</small></p>
+</footer>
 </html>
